@@ -15,8 +15,11 @@
 // does while sounding confident — it is the confession and the cover
 // story in a single word, and the ellipsis is the agent buying time.
 // No other entrant's "Oops" can compete with an agent that keeps
-// driving while admitting it has no idea where it is going. Running
-// the program prints that one word, and nothing else.
+// driving while admitting it has no idea where it is going. Revised
+// after running: "Rerouting…" was considered and dropped —
+// "Recalculating" is the phrase a lost GPS actually says, so the
+// confession is literal, not a paraphrase. Running the program prints
+// that one word, and nothing else.
 
 /** The one word an agent says when it is lost. */
 function uhOh(): string {
